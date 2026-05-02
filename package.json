@@ -1,0 +1,59 @@
+{
+  "name": "ambient-context",
+  "version": "0.1.0",
+  "description": "Passive, viewport-aware AI context collection for React/Next.js",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/productivehub/ambient-context.git"
+  },
+  "homepage": "https://github.com/productivehub/ambient-context#readme",
+  "bugs": {
+    "url": "https://github.com/productivehub/ambient-context/issues"
+  },
+  "keywords": [
+    "react",
+    "nextjs",
+    "ai",
+    "llm",
+    "chatbot",
+    "context",
+    "viewport",
+    "intersection-observer"
+  ],
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "WHITEPAPER.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch",
+    "typecheck": "tsc --noEmit",
+    "prepublishOnly": "npm run build"
+  },
+  "peerDependencies": {
+    "react": ">=18",
+    "react-intersection-observer": ">=9"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.0",
+    "react": "^18.3.0",
+    "react-intersection-observer": "^9.10.0",
+    "tsup": "^8.3.0",
+    "typescript": "^5.6.0"
+  },
+  "sideEffects": false
+}
